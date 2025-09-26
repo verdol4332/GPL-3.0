@@ -1,0 +1,27 @@
+
+---
+
+### 🔴 **5. README у вигляді портфоліо-сторінки**
+
+```markdown
+# 👋 Hi, I'm Dmytro
+
+Welcome to my GitHub profile! I'm a full-stack developer passionate about open-source, AI, and clean code.
+
+## 🔧 Skills
+
+- Frontend: React, Vue, Svelte
+- Backend: Node.js, Django, FastAPI
+- DevOps: Docker, GitHub Actions
+
+## 📁 Projects
+
+- [Portfolio Website](https://dmytro.dev)
+- [AI Chatbot](https://github.com/dmytrodev/aibot)
+- [REST API Boilerplate](https://github.com/dmytrodev/rest-api-template)
+
+## 📬 Contact
+
+- Email: dmytro@example.com
+- LinkedIn: [linkedin.com/in/dmytrodev](https://linkedin.com/in/dmytrodev)
+
